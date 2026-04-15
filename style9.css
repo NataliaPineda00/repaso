@@ -1,0 +1,64 @@
+body {
+    background: url(https://digital-circus.net/wp-content/uploads/2023/11/The_Amazing_Digital_Circus-9.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+p {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.usuario {
+    font-family: arial;
+    font-size: 20px;
+    padding: 5px;
+    border-radius: 10px;
+    display: block;
+    width: 15%;    
+    margin: 0 auto;
+}
+
+.personaje {
+    font-family: arial;
+    font-size: 20px;
+    padding: 5px;
+    border-radius: 10px;
+    display: block;
+    width: 15%;    
+    margin: 0 auto;
+}
+
+.contraseña {
+    font-family: arial;
+    font-size: 20px;
+    padding: 5px;
+    border-radius: 10px;
+    display: block;
+    width: 15%;    
+    margin: 0 auto;
+}
+.codigo {
+    font-family: arial;
+    font-size: 20px;
+    padding: 5px;
+    border-radius: 10px;
+    display: block;
+    width: 15%;    
+    margin: 0 auto;
+}
+
+.boton1 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    padding: 5px;
+    border-radius: 10px;
+    display: block;
+    width: 18%;    
+    margin: 0 auto; 
+    background-color: rgb(106, 187, 160);
+    color: black;
+}
